@@ -40,16 +40,23 @@ A realistic Computer-Based Test (CBT) platform for JEE Main exam practice, built
      ```
 
 3. **Configure Database Connection**
-   - Copy the example config file (if available) or create `config/config.php`
-   - Update the database credentials:
+   - Copy the example configuration file:
+     ```bash
+     cp config/config.php.example config/config.php
+     ```
+     Or on Windows:
+     ```bash
+     copy config\config.php.example config\config.php
+     ```
+   - Edit `config/config.php` and update your database credentials:
      ```php
-     <?php
      define('DB_HOST', 'localhost');
      define('DB_NAME', 'your_database_name');
      define('DB_USER', 'your_username');
      define('DB_PASS', 'your_password');
-     ?>
+     define('BASE_URL', 'http://localhost/exam/');
      ```
+   - **Important**: Never commit `config/config.php` to git (it's already in .gitignore)
 
 4. **Set Permissions**
    - Make sure the `uploads/` directory is writable:
