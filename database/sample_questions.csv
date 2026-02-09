@@ -1,0 +1,79 @@
+subject,qno,type,question_text,option_a,option_b,option_c,option_d,correct
+PHY,1,MCQ,What is the SI unit of force?,Newton,Joule,Watt,Pascal,A
+PHY,2,MCQ,The speed of light in vacuum is approximately:,3 × 10^8 m/s,3 × 10^6 m/s,3 × 10^10 m/s,3 × 10^5 m/s,A
+PHY,3,MCQ,Which law of motion states that F = ma?,First Law,Second Law,Third Law,Zeroth Law,B
+PHY,4,MCQ,The dimensional formula for velocity is:,[LT^-1],[LT^-2],[MLT^-1],[ML^2T^-2],A
+PHY,5,MCQ,What is the value of gravitational acceleration on Earth?,9.8 m/s²,10 m/s²,8.8 m/s²,11 m/s²,A
+PHY,6,MCQ,The SI unit of electric current is:,Ampere,Volt,Ohm,Coulomb,A
+PHY,7,MCQ,Which of the following is a vector quantity?,Speed,Distance,Velocity,Temperature,C
+PHY,8,MCQ,The work done by a force is maximum when the angle between force and displacement is:,0°,45°,90°,180°,A
+PHY,9,MCQ,The unit of power is:,Watt,Joule,Newton,Pascal,A
+PHY,10,MCQ,What is the formula for kinetic energy?,1/2 mv²,mgh,Fd,Pt,A
+PHY,11,MCQ,The wavelength of visible light is approximately:,400-700 nm,100-400 nm,700-1000 nm,1-100 nm,A
+PHY,12,MCQ,Ohm's law relates:,V and I,P and E,F and a,m and v,A
+PHY,13,MCQ,The SI unit of frequency is:,Hertz,Decibel,Watt,Joule,A
+PHY,14,MCQ,Which quantity remains constant in uniform circular motion?,Speed,Velocity,Acceleration,Displacement,A
+PHY,15,MCQ,The escape velocity from Earth is approximately:,11.2 km/s,9.8 km/s,7.9 km/s,15 km/s,A
+PHY,16,MCQ,The principle of conservation of energy states that:,Energy cannot be created or destroyed,Energy is always conserved in all forms,Total energy remains constant,All of the above,D
+PHY,17,MCQ,The refractive index of water is approximately:,1.33,1.5,1.0,2.42,A
+PHY,18,MCQ,Which type of lens converges light rays?,Concave,Convex,Cylindrical,Plano-concave,B
+PHY,19,MCQ,The SI unit of magnetic flux is:,Weber,Tesla,Henry,Gauss,A
+PHY,20,MCQ,The time period of a simple pendulum depends on:,Length and g,Mass and length,Amplitude only,Mass only,A
+PHY,21,MCQ,What is the formula for electric power?,VI,V²/R,I²R,All of the above,D
+PHY,22,MCQ,The specific heat capacity of water is:,4200 J/kg°C,2100 J/kg°C,1000 J/kg°C,840 J/kg°C,A
+PHY,23,MCQ,Young's modulus is related to:,Elasticity,Viscosity,Surface tension,Density,A
+PHY,24,MCQ,The direction of magnetic force on a moving charge is given by:,Fleming's Left Hand Rule,Fleming's Right Hand Rule,Lenz's Law,Ampere's Law,A
+PHY,25,MCQ,The principle of superposition applies to:,Waves,Particles,Forces,All of the above,D
+CHE,1,MCQ,What is the atomic number of Carbon?,4,6,8,12,B
+CHE,2,MCQ,Which gas is most abundant in Earth's atmosphere?,Oxygen,Nitrogen,Carbon dioxide,Argon,B
+CHE,3,MCQ,The pH of a neutral solution is:,0,7,14,1,B
+CHE,4,MCQ,What is the chemical formula for water?,H2O,H2O2,HO,H3O,A
+CHE,5,MCQ,Which element is represented by the symbol 'Fe'?,Fluorine,Iron,Francium,Fermium,B
+CHE,6,MCQ,The valency of oxygen is:,1,2,3,4,B
+CHE,7,MCQ,Avogadro's number is approximately:,6.022 × 10^23,6.022 × 10^22,6.022 × 10^24,6.022 × 10^21,A
+CHE,8,MCQ,Which of the following is a noble gas?,Nitrogen,Helium,Hydrogen,Oxygen,B
+CHE,9,MCQ,The molecular mass of water (H2O) is:,16,18,20,22,B
+CHE,10,MCQ,Which acid is found in vinegar?,Citric acid,Acetic acid,Hydrochloric acid,Sulfuric acid,B
+CHE,11,MCQ,The process of rusting is an example of:,Reduction,Oxidation,Neutralization,Sublimation,B
+CHE,12,MCQ,The SI unit of amount of substance is:,Gram,Kilogram,Mole,Liter,C
+CHE,13,MCQ,Which metal is liquid at room temperature?,Iron,Mercury,Gold,Aluminum,B
+CHE,14,MCQ,The number of electrons in a neutral Carbon atom is:,4,6,8,12,B
+CHE,15,MCQ,What type of bond is formed by sharing of electrons?,Ionic,Covalent,Metallic,Hydrogen,B
+CHE,16,MCQ,The periodic table was developed by:,Marie Curie,Dmitri Mendeleev,Albert Einstein,Antoine Lavoisier,B
+CHE,17,MCQ,Which of the following is an exothermic reaction?,Photosynthesis,Melting of ice,Combustion,Evaporation,C
+CHE,18,MCQ,The common name for sodium chloride is:,Baking soda,Table salt,Washing soda,Caustic soda,B
+CHE,19,MCQ,Which gas is produced when metals react with acids?,Oxygen,Hydrogen,Nitrogen,Carbon dioxide,B
+CHE,20,MCQ,The atomic radius generally decreases across a period because:,Nuclear charge increases,Number of shells increases,Electrons are added to same shell,Shielding increases,A
+CHE,21,MCQ,Which of the following is a strong acid?,CH3COOH,HCl,H2CO3,H3PO4,B
+CHE,22,MCQ,The shape of a methane (CH4) molecule is:,Linear,Tetrahedral,Trigonal planar,Octahedral,B
+CHE,23,MCQ,What is the oxidation state of Oxygen in H2O?,+2,-2,0,+1,B
+CHE,24,MCQ,Which catalyst is used in Haber process?,Iron,Platinum,Nickel,Vanadium pentoxide,A
+CHE,25,MCQ,The functional group in alcohols is:,-COOH,-CHO,-OH,-NH2,C
+MATH,1,MCQ,What is the value of π (pi) approximately?,2.14,3.14,4.14,5.14,B
+MATH,2,MCQ,The sum of angles in a triangle is:,90°,180°,270°,360°,B
+MATH,3,MCQ,What is the derivative of x²?,x,2x,x²,2,B
+MATH,4,MCQ,The value of sin 90° is:,0,1,-1,undefined,B
+MATH,5,MCQ,What is the formula for the area of a circle?,"πr","πr²","2πr","πd",B
+MATH,6,MCQ,The quadratic formula is:,"x = (-b ± √(b²-4ac))/2a","x = (-b ± √(b²+4ac))/2a","x = (b ± √(b²-4ac))/2a","x = (-b ± √(b²-4ac))/a",A
+MATH,7,MCQ,What is the value of log₁₀ 100?,1,2,3,4,B
+MATH,8,MCQ,The slope of a horizontal line is:,0,1,-1,undefined,A
+MATH,9,MCQ,What is the integral of 1/x?,ln x,e^x,x,1/x²,A
+MATH,10,MCQ,The Pythagorean theorem is:,a² + b² = c²,a + b = c,a² - b² = c²,ab = c,A
+MATH,11,MCQ,What is the value of cos 0°?,0,1,-1,undefined,B
+MATH,12,MCQ,The determinant of a 2×2 identity matrix is:,0,1,2,-1,B
+MATH,13,MCQ,What is the derivative of sin x?,cos x,-cos x,sin x,-sin x,A
+MATH,14,MCQ,The value of e (Euler's number) is approximately:,1.718,2.718,3.718,4.718,B
+MATH,15,MCQ,The formula for compound interest is:,"A = P(1 + r/n)^nt","A = P + rt","A = Prt","A = P(1-r)^t",A
+MATH,16,MCQ,What is the square root of 144?,10,11,12,13,C
+MATH,17,MCQ,The number of degrees in a radian is approximately:,45.3,57.3,90.0,180.0,B
+MATH,18,MCQ,What is the value of tan 45°?,0,1,√3,1/√3,B
+MATH,19,MCQ,The sum of first n natural numbers is:,n(n+1)/2,n(n-1)/2,n²,n(n+1),A
+MATH,20,MCQ,What is the LCM of 12 and 18?,36,72,6,24,A
+
+
+
+MATH,21,MCQ,"If the system of equations x + y + z = 6, x + 2y + 3z = 10, x + 2y + lambda*z = mu has infinite solutions, then lambda + mu is equal to:",18,13,22,15,B
+MATH,22,MCQ,"The value of the integral from 0 to pi/2 of (sin^n x)/(sin^n x + cos^n x) dx is:",pi,pi/2,pi/4,pi/8,C
+MATH,23,MCQ,"If z is a complex number such that |z| = 1 and arg(z) = theta, then arg((1+z)/(1+conj(z))) is:",theta,theta/2,pi - theta,-theta,A
+MATH,24,MCQ,"The area bounded by the curve y^2 = 4x and the line x = 3 is:",4*sqrt(3),8*sqrt(3),12*sqrt(3),16*sqrt(3),B
+MATH,25,MCQ,"If the sum of the first n terms of an AP is 3n^2 + 5n and its m-th term is 164, then m is:",26,27,28,29,B

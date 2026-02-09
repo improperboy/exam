@@ -1,0 +1,52 @@
+# PHP Configuration Files
+config/config.php
+
+# Uploaded Files
+uploads/*
+!uploads/.gitkeep
+
+# Vendor Directory (if using Composer)
+vendor/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# OS Files
+*.log
+*.tmp
+*.cache
+
+# Environment Files
+.env
+.env.local
+
+# Backup Files
+*.bak
+*.backup
+*.sql.backup
+
+# Session Files
+sessions/
+tmp/
+
+# Database Credentials (if stored separately)
+*.db
+*.sqlite
+
+# Node Modules (if using any frontend build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build Files
+dist/
+build/
+
+# Error Logs
+error_log
+php_error.log
